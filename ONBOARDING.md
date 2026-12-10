@@ -6,16 +6,18 @@ running on a new laptop, with your content, and with Claude Code already knowing
 
 ## 1. Get the code
 
-Copy the whole `AgentBuilder` folder, by git (recommended) or as a zip **without** `frontend/node_modules`,
-`frontend/.next`, `backend/.venv` and `backend/data`. Secrets and local data are not part of the code; step 3 moves
-your content separately.
+```bash
+git clone https://github.com/NirmalVHrone/BuilderA.git
+cd BuilderA
+```
+
+Secrets and local data are not in the repository; step 3 moves your content separately.
 
 ## 2. Set up
 
 Requires [uv](https://docs.astral.sh/uv/) and Node.js 20+.
 
 ```bash
-cd AgentBuilder
 ./scripts/bootstrap.sh      # installs dependencies, creates backend/.env and frontend/.env.local
 ./dev.sh                    # http://localhost:3000  (API docs: http://localhost:8000/docs)
 ```
@@ -48,7 +50,7 @@ To share only *some* agents, use **Plugins → Export** instead and install the 
 
 ## 4. Open Claude Code
 
-Run `claude` in the `AgentBuilder` folder. It automatically reads `CLAUDE.md`:
+Run `claude` in the project folder. It automatically reads `CLAUDE.md`:
 - what the app does, and where everything lives;
 - the commands, and the conventions;
 - the gotchas found while building it (Next.js 16 and React Flow v13 quirks, SQLite locking, the Opus 5.5 rules for
