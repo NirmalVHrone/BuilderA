@@ -1,0 +1,10 @@
+{
+  "name": "Web Research",
+  "version": "1.0.0",
+  "description": "Tavily web search tool, a research sub-agent and a Research Assistant agent that answers with cited sources. Requires TAVILY_API_KEY in backend/.env.",
+  "author": "Agent Builder examples",
+  "homepage": "https://tavily.com",
+  "requires_env": [
+    "TAVILY_API_KEY"
+  ]
+}

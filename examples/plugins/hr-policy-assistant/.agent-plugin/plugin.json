@@ -1,0 +1,6 @@
+{
+  "name": "HR Policy Assistant",
+  "version": "1.0.0",
+  "description": "Sample HR knowledge base (leave, travel, expenses), an answer-format skill and a ready-to-use HR agent. No extra API keys needed.",
+  "author": "Agent Builder examples"
+}

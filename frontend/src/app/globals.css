@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #18181b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #09090b;
+    --foreground: #f4f4f5;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* Rendered markdown in chat messages */
+.prose-chat > * + * { margin-top: 0.6em; }
+.prose-chat ul { list-style: disc; padding-left: 1.25rem; }
+.prose-chat ol { list-style: decimal; padding-left: 1.25rem; }
+.prose-chat h1, .prose-chat h2, .prose-chat h3 { font-weight: 600; }
+.prose-chat a { color: #4f46e5; text-decoration: underline; }
+.prose-chat code { font-family: var(--font-geist-mono), monospace; font-size: 0.85em; background: rgb(127 127 127 / 0.15); padding: 0.1em 0.3em; border-radius: 4px; }
+.prose-chat pre { overflow-x: auto; background: rgb(127 127 127 / 0.12); padding: 0.75rem; border-radius: 8px; }
+.prose-chat pre code { background: none; padding: 0; }
+.prose-chat table { border-collapse: collapse; font-size: 0.9em; }
+.prose-chat th, .prose-chat td { border: 1px solid rgb(127 127 127 / 0.3); padding: 0.3em 0.6em; }

@@ -1,0 +1,32 @@
+{
+  "name": "Web search",
+  "description": "Search the web for current information. Returns titles, URLs and content snippets. Use for recent events, facts you are unsure about, or anything not in a knowledge base.",
+  "method": "POST",
+  "url": "https://api.tavily.com/search",
+  "headers": {
+    "Authorization": "Bearer ${TAVILY_API_KEY}"
+  },
+  "params": [
+    {
+      "name": "query",
+      "type": "string",
+      "description": "The search query",
+      "required": true,
+      "location": "body"
+    },
+    {
+      "name": "max_results",
+      "type": "integer",
+      "description": "Number of results (1-10, default 5)",
+      "required": false,
+      "location": "body"
+    },
+    {
+      "name": "topic",
+      "type": "string",
+      "description": "'general' or 'news'",
+      "required": false,
+      "location": "body"
+    }
+  ]
+}
